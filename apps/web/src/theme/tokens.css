@@ -1,0 +1,23 @@
+:root[data-mantine-color-scheme='light'] {
+  --parley-surface: #ffffff;
+  --parley-sidebar: #f3f0e9;
+  --parley-border: #e6e1d7;
+  --parley-user-bubble: #ece8df;
+  --parley-code-bg: #f3f0e9;
+  --parley-cite-bg: #dcece7;
+  --parley-cite-fg: #1d5c4d;
+  --parley-highlight: #fbefc4;
+  --parley-highlight-border: #c9961a;
+}
+
+:root[data-mantine-color-scheme='dark'] {
+  --parley-surface: #23211e;
+  --parley-sidebar: #161513;
+  --parley-border: #35322d;
+  --parley-user-bubble: #2e2b27;
+  --parley-code-bg: #161513;
+  --parley-cite-bg: #1f3a33;
+  --parley-cite-fg: #9fd4c3;
+  --parley-highlight: #3f3416;
+  --parley-highlight-border: #d9a92b;
+}

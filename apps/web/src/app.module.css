@@ -1,0 +1,25 @@
+.page {
+  max-width: rem(640px);
+  margin: 0 auto;
+  padding: rem(48px) rem(24px);
+
+  @mixin smaller-than $mantine-breakpoint-sm {
+    padding: rem(24px) rem(16px);
+  }
+}
+
+.card {
+  padding: rem(20px);
+  background: var(--parley-surface);
+  border: 1px solid var(--parley-border);
+  border-radius: var(--mantine-radius-lg);
+}
+
+.citation {
+  padding: 0 rem(6px);
+  border-radius: var(--mantine-radius-xs);
+  background: var(--parley-cite-bg);
+  color: var(--parley-cite-fg);
+  font-family: var(--mantine-font-family-monospace);
+  font-size: var(--mantine-font-size-xs);
+}
