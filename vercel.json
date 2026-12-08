@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "pnpm turbo run build --filter=@parley/web",
+  "buildCommand": "pnpm turbo run build --filter=@parley/web --filter=@parley/api",
   "outputDirectory": "apps/web/dist",
   "regions": ["dub1"],
   "rewrites": [

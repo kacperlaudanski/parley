@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",
+    "build": "esbuild src/vercel.ts --bundle --platform=node --target=node22 --format=esm --external:pino-pretty --outfile=dist/vercel.js",
     "typecheck": "tsc",
     "test": "vitest run"
   },
@@ -16,6 +17,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.20.5",
+    "esbuild": "^0.28.2",
     "pino-pretty": "^13.2.0",
     "tsx": "^4.23.15"
   }
