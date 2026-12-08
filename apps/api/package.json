@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/server.ts",
-    "build": "esbuild src/vercel.ts --bundle --platform=node --target=node22 --format=esm --external:pino-pretty --outfile=dist/vercel.js",
+    "build": "esbuild src/vercel.ts --bundle --platform=node --target=node22 --format=esm --external:pino-pretty --outfile=dist/vercel.js --banner:js=\"import { createRequire } from 'node:module'; const require = createRequire(import.meta.url);\"",
     "typecheck": "tsc",
     "test": "vitest run"
   },
