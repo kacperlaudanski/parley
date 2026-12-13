@@ -22,6 +22,13 @@
       "when": 1796667484726,
       "tag": "0002_snake-case-column",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1797185628048,
+      "tag": "0003_note-content-hash",
+      "breakpoints": true
     }
   ]
 }
